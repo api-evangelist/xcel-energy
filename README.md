@@ -1,4 +1,4 @@
-# Xcel Energy (xcel-energy)
+# Xcel Energy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,116 +66,175 @@
 
 Xcel Energy is a major U.S. electricity and natural gas utility holding company headquartered in Minneapolis, Minnesota, providing service to approximately 3.7 million electricity customers and 2.1 million natural gas customers across eight Midwestern and Western states: Colorado, Minnesota, Texas, New Mexico, North Dakota, South Dakota, Michigan, and Wisconsin. Xcel Energy operates a developer portal at developer-apim.aws.xcelenergy.com that organizes APIs across customer account management, billing, payments, product and service offerings, and request service. The company provides Green Button Connect My Data APIs based on the ESPI (Energy Services Provider Interface) standard developed by NAESB, enabling authorized third-party applications to access customer energy usage data via OAuth 2.0. Xcel Energy also supports IEEE 2030.5 protocol on newer Itron Gen 5 Riva smart meters for direct local-network access to real-time energy data including solar production. Beyond data APIs, Xcel Energy is a Fortune 500 company investing in clean energy, grid modernization, electric vehicle programs, demand response, and renewable energy interconnection.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/api-evangelist/xcel-energy/refs/heads/main/apis.yml)
+**Areas:** Electric Utility · Energy · Energy Data · Green Button · Natural Gas · Smart Grid · Smart Meter · Utility · ESPI · IEEE 2030.5 · Fortune 500 · Utilities
 
-**Run:** [Capabilities Using Naftiko](https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=company-api-evangelist&utm_content=repo)
+## Xcel Energy on APIs.io
 
-## Tags:
+Everything profiled for Xcel Energy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xcel-energy/](https://apis.io/providers/xcel-energy/)** — or go straight to one of the APIs or properties below.
 
- - Electric Utility, Energy, Energy Data, Green Button, Natural Gas, Smart Grid, Smart Meter, Utility, ESPI, IEEE 2030.5
+### APIs (29)
 
-## Timestamps
+- [Xcel Energy ApplicationInformation API](https://apis.io/apis/xcel-energy/xcel-energy-applicationinformation-api/) — Third-party application registration metadata used by the Data Custodian.
+- [Xcel Energy Authorization API](https://apis.io/apis/xcel-energy/xcel-energy-authorization-api/) — OAuth 2.0 authorizations granted by retail customers to third-party applications.
+- [Xcel Energy Batch API](https://apis.io/apis/xcel-energy/xcel-energy-batch-api/) — Bulk Atom feeds aggregating multiple resources for a subscription.
+- [Xcel Energy Configuration API](https://apis.io/apis/xcel-energy/xcel-energy-configuration-api/) — Configuration resource for a device.
+- [Xcel Energy DER API](https://apis.io/apis/xcel-energy/xcel-energy-der-api/) — Distributed Energy Resource programs, controls, and settings.
+- [Xcel Energy DeviceCapability API](https://apis.io/apis/xcel-energy/xcel-energy-devicecapability-api/) — Root resource that lists the function sets supported by the meter.
+- [Xcel Energy ElectricPowerQualitySummary API](https://apis.io/apis/xcel-energy/xcel-energy-electricpowerqualitysummary-api/) — Aggregate power-quality measurements for a UsagePoint.
+- [Xcel Energy ElectricPowerUsageSummary API](https://apis.io/apis/xcel-energy/xcel-energy-electricpowerusagesummary-api/) — Billing-period aggregate summaries of electric power usage.
+- [Xcel Energy EndDevice API](https://apis.io/apis/xcel-energy/xcel-energy-enddevice-api/) — End devices managed by the meter (the meter itself and any subordinate devices).
+- [Xcel Energy FunctionSetAssignments API](https://apis.io/apis/xcel-energy/xcel-energy-functionsetassignments-api/) — Groups of function sets assigned to an EndDevice by the server operator.
+- [Xcel Energy IntervalBlock API](https://apis.io/apis/xcel-energy/xcel-energy-intervalblock-api/) — Time-series interval-level energy usage data captured at a meter.
+- [Xcel Energy LocalTimeParameters API](https://apis.io/apis/xcel-energy/xcel-energy-localtimeparameters-api/) — Time zone and daylight-savings-time parameters used to interpret interval timestamps.
+- [Xcel Energy Log API](https://apis.io/apis/xcel-energy/xcel-energy-log-api/) — Log events emitted by the device.
+- [Xcel Energy Messaging API](https://apis.io/apis/xcel-energy/xcel-energy-messaging-api/) — Text and HTML messages targeted at end-users.
+- [Xcel Energy MeterReading API](https://apis.io/apis/xcel-energy/xcel-energy-meterreading-api/) — Container for measured IntervalBlocks captured at a UsagePoint.
+- [Xcel Energy MirrorUsagePoint API](https://apis.io/apis/xcel-energy/xcel-energy-mirrorusagepoint-api/) — Client-supplied mirror usage points used to publish readings to the server.
+- [Xcel Energy PowerStatus API](https://apis.io/apis/xcel-energy/xcel-energy-powerstatus-api/) — Real-time power flow and battery status for a device.
+- [Xcel Energy ReadingType API](https://apis.io/apis/xcel-energy/xcel-energy-readingtype-api/) — Metadata describing the units, multiplier, accumulation, and flow direction of meter readings.
+- [Xcel Energy Registration API](https://apis.io/apis/xcel-energy/xcel-energy-registration-api/) — EndDevice registration and provisioning state.
+- [Xcel Energy Response API](https://apis.io/apis/xcel-energy/xcel-energy-response-api/) — Acknowledgement responses for received events.
+- [Xcel Energy RetailCustomer API](https://apis.io/apis/xcel-energy/xcel-energy-retailcustomer-api/) — Retail customer, account, agreement, service location, and meter information.
+- [Xcel Energy SelfDevice API](https://apis.io/apis/xcel-energy/xcel-energy-selfdevice-api/) — Convenience resource referring to the device that hosts the API.
+- [Xcel Energy Subscription API](https://apis.io/apis/xcel-energy/xcel-energy-subscription-api/) — Subscription/notification resources for resource-change events.
+- [Xcel Energy Time API](https://apis.io/apis/xcel-energy/xcel-energy-time-api/) — Current device time and time-zone configuration.
+- [Xcel Energy UsagePoint API](https://apis.io/apis/xcel-energy/xcel-energy-usagepoint-api/) — Logical metered points that produce energy usage data for a service.
+- [Xcel Energy Demand Response API](https://apis.io/apis/xcel-energy/xcel-energy-demand-response-api/) — Demand Response programs and load control events.
+- [Xcel Energy Device Information API](https://apis.io/apis/xcel-energy/xcel-energy-device-information-api/) — Manufacturer, hardware, and firmware metadata for a device.
+- [Xcel Energy Device Status API](https://apis.io/apis/xcel-energy/xcel-energy-device-status-api/) — Operational status, op-time, and event indicators for a device.
+- [Xcel Energy Service Status API](https://apis.io/apis/xcel-energy/xcel-energy-service-status-api/) — Operational status of the Green Button Connect My Data service.
 
-- **Created:** 2024-01-01
-- **Modified:** 2026-05-03
+### Published properties
 
-## APIs
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### Xcel Energy Green Button Connect My Data API
-Green Button Connect My Data API based on the ESPI (Energy Services Provider Interface) standard developed by NAESB. Enables authorized third-party applications to access customer electricity and natural gas usage data from Xcel Energy smart meters. Supports RESTful access to metered resource data including usage intervals, billing data, and meter readings. Customer authorization is granted via OAuth 2.0 and follows the Green Button Connect specification used by utilities across North America.
+#### Agentic access (1)
 
-**Human URL:** [https://developer-apim.aws.xcelenergy.com/](https://developer-apim.aws.xcelenergy.com/)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags:
+- [Xcel Energy Agentic Access](https://apis.io/agentic-access/xcel-energy/xcel-energy-agentic-access/)
 
- - Energy Data, Green Button, ESPI, Smart Meter, Usage Data, OAuth 2.0
+#### Collections (29)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://developer-apim.aws.xcelenergy.com/)
-- [DeveloperPortal](https://developer-apim.aws.xcelenergy.com/)
-- [Authentication](https://developer-apim.aws.xcelenergy.com/login)
-- [OpenAPI](openapi/xcel-energy-green-button-api.yaml)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation API](https://apis.io/collections/xcel-energy/open-xcel-energy-applicationinformation-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation Authorization API](https://apis.io/collections/xcel-energy/open-xcel-energy-authorization-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation Batch API](https://apis.io/collections/xcel-energy/open-xcel-energy-batch-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation Configuration API](https://apis.io/collections/xcel-energy/open-xcel-energy-configuration-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation DemandResponse API](https://apis.io/collections/xcel-energy/open-xcel-energy-demandresponse-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation DER API](https://apis.io/collections/xcel-energy/open-xcel-energy-der-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation DeviceCapability API](https://apis.io/collections/xcel-energy/open-xcel-energy-devicecapability-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation DeviceInformation API](https://apis.io/collections/xcel-energy/open-xcel-energy-deviceinformation-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation DeviceStatus API](https://apis.io/collections/xcel-energy/open-xcel-energy-devicestatus-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation ElectricPowerQualitySummary API](https://apis.io/collections/xcel-energy/open-xcel-energy-electricpowerqualitysummary-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation ElectricPowerUsageSummary API](https://apis.io/collections/xcel-energy/open-xcel-energy-electricpowerusagesummary-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation EndDevice API](https://apis.io/collections/xcel-energy/open-xcel-energy-enddevice-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation FunctionSetAssignments API](https://apis.io/collections/xcel-energy/open-xcel-energy-functionsetassignments-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation IntervalBlock API](https://apis.io/collections/xcel-energy/open-xcel-energy-intervalblock-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation LocalTimeParameters API](https://apis.io/collections/xcel-energy/open-xcel-energy-localtimeparameters-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation Log API](https://apis.io/collections/xcel-energy/open-xcel-energy-log-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation Messaging API](https://apis.io/collections/xcel-energy/open-xcel-energy-messaging-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation MeterReading API](https://apis.io/collections/xcel-energy/open-xcel-energy-meterreading-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation MirrorUsagePoint API](https://apis.io/collections/xcel-energy/open-xcel-energy-mirrorusagepoint-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation PowerStatus API](https://apis.io/collections/xcel-energy/open-xcel-energy-powerstatus-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation ReadingType API](https://apis.io/collections/xcel-energy/open-xcel-energy-readingtype-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation Registration API](https://apis.io/collections/xcel-energy/open-xcel-energy-registration-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation Response API](https://apis.io/collections/xcel-energy/open-xcel-energy-response-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation RetailCustomer API](https://apis.io/collections/xcel-energy/open-xcel-energy-retailcustomer-api/)
+- [Xcel Energy Green Button Connect My Data ApplicationInformation SelfDevice API](https://apis.io/collections/xcel-energy/open-xcel-energy-selfdevice-api/)
+- …and 4 more published on APIs.io
 
-### Xcel Energy Smart Meter IEEE 2030.5 API
-IEEE 2030.5 compliant API server built into Itron Gen 5 Riva smart meters deployed by Xcel Energy. Provides real-time and time-delineated energy usage data including solar production information directly from the meter device on the local network. Supports meter reading, usage monitoring, and demand response integration following the Smart Energy Profile 2.0 (IEEE 2030.5) specification.
+#### Security (2)
 
-**Human URL:** [https://developer-apim.aws.xcelenergy.com/](https://developer-apim.aws.xcelenergy.com/)
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Tags:
+- [Xcel Energy Authentication](https://apis.io/security/xcel-energy/xcel-energy-authentication/)
+- [Xcel Energy Domain Security](https://apis.io/security/xcel-energy/xcel-energy-domain-security/)
 
- - IEEE 2030.5, Smart Meter, Energy Usage, Solar, Demand Response, Local Network
+#### OAuth scopes (1)
 
-#### Properties
+The permissions the API asks for.
 
-- [Documentation](https://developer-apim.aws.xcelenergy.com/)
-- [DeveloperPortal](https://developer-apim.aws.xcelenergy.com/)
-- [OpenAPI](openapi/xcel-energy-smart-meter-api.yaml)
+- [Xcel Energy Scopes](https://apis.io/scopes/xcel-energy/xcel-energy-scopes/)
 
-## Common Properties
+#### Plans and pricing (1)
 
-- [DeveloperPortal](https://developer-apim.aws.xcelenergy.com/)
-- [Portal](https://developer-apim.aws.xcelenergy.com/)
-- [SignUp](https://developer-apim.aws.xcelenergy.com/register)
-- [Login](https://developer-apim.aws.xcelenergy.com/login)
-- [TermsOfService](https://developer-apim.aws.xcelenergy.com/terms)
-- [PrivacyPolicy](https://www.xcelenergy.com/privacy_policy)
+Published plans, tiers and prices.
+
+- [Xcel Energy Plans Pricing](https://apis.io/plans/xcel-energy/xcel-energy-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Xcel Energy Rate Limits](https://apis.io/rate-limits/xcel-energy/xcel-energy-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Xcel Energy Finops](https://apis.io/finops/xcel-energy/xcel-energy-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.xcelenergy.com/)
 - [Support](https://www.xcelenergy.com/contact_us)
-- [LinkedIn](https://www.linkedin.com/company/xcel-energy)
-- [X](https://twitter.com/xcelenergy)
-- [YouTube](https://www.youtube.com/user/XcelEnergyVideo)
+- [Terms of service](https://developer-apim.aws.xcelenergy.com/terms)
+- [Privacy policy](https://www.xcelenergy.com/privacy_policy)
+- [GitHub](https://github.com/Xcel-Energy)
 
-## Features
+## API Evangelist rating
 
-| Name | Description |
-|------|-------------|
-| Green Button Connect My Data | OAuth 2.0 authorized API access to customer electricity and natural gas usage data following the ESPI standard. |
-| IEEE 2030.5 Smart Meter API | Direct local-network access to real-time energy data including solar production from Itron Gen 5 Riva meters. |
-| Customer Account Management | API category covering customer account profile, preferences, and service management. |
-| Billing & Billing Account Management | API category for billing data, statements, and billing account operations. |
-| Payments & Payment Services | API category for payment processing and payment service operations against customer accounts. |
-| Product & Service Offerings | API category covering Xcel Energy product and service catalog and program enrollment. |
-| Request Service & Help | API category for service requests, support workflows, and customer help operations. |
-| Smart Meter Data | Interval and billing-quality energy usage data captured from Xcel Energy smart meters across electricity and natural gas. |
-| Demand Response Integration | Programs that allow utilities and third parties to coordinate load reduction events with smart meter and DER endpoints. |
-| Solar Interconnection Data | Solar production data exposed through smart meter endpoints for customers with on-site photovoltaic systems. |
+**Kin Score 15.0** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-## Use Cases
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 16.5 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 5.3 |
 
-| Name | Description |
-|------|-------------|
-| Energy Management Applications | Third-party apps that help customers track and reduce electricity and natural gas usage. |
-| Solar Monitoring | Applications that track on-site solar production and consumption from IEEE 2030.5 smart meters. |
-| Home Energy Automation | Smart home and HVAC systems that automate energy use based on real-time meter data. |
-| Sustainability Reporting | Commercial customers reporting carbon and energy data for ESG and sustainability disclosures. |
-| Building Performance Benchmarking | Whole-building energy benchmarking for ENERGY STAR Portfolio Manager and similar tools. |
-| Demand Response Programs | Aggregators and DER providers integrating with utility dispatch signals. |
-| Electric Vehicle Charging Optimization | EV charging applications that schedule charging based on time-of-use rates and grid conditions. |
-| Research and Policy Analysis | Academic and policy research on energy consumption patterns and decarbonization. |
+**Agent readiness 24.7** — agent-aware
 
-## Integrations
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bound |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
 
-| Name | Description |
-|------|-------------|
-| Green Button Alliance | Certified Green Button Connect My Data implementation interoperable with the Green Button ecosystem. |
-| NAESB ESPI | Implements the North American Energy Standards Board Energy Services Provider Interface standard for energy usage data. |
-| IEEE 2030.5 | Smart Energy Profile 2.0 standard implemented on Itron Gen 5 Riva meters for local device APIs. |
-| Itron | Smart meter deployments use Itron Gen 5 Riva devices that host the IEEE 2030.5 server. |
-| ENERGY STAR Portfolio Manager | Whole-building benchmarking workflows can consume Green Button data for commercial customers. |
-| OAuth 2.0 | Authorization framework used for customer-consented access to Green Button Connect My Data. |
+**Regulatory alignment 23.8** — Energy & Utilities
 
-## Solutions
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xcel-energy/](https://apis.io/providers/xcel-energy/).
 
-| Name | Description |
-|------|-------------|
-| Residential Customers | Residential energy usage, billing, and program enrollment across electricity and natural gas service. |
-| Business Customers | Commercial and industrial customer programs, rates, and aggregated usage data. |
-| Third-Party Service Providers | Authorized energy management, demand response, and sustainability service providers consuming Green Button data. |
-| Trade Partners | Contractors, installers, and program partners delivering energy efficiency and renewable installations. |
-| Researchers and Policy Analysts | Anonymized and customer-authorized data access for academic and policy research. |
+## How this profile is made
 
-## Maintainers
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-**FN:** Kin Lane
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Xcel Energy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
-**Email:** kin@apievangelist.com
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xcel-energy/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

@@ -98,11 +98,11 @@ Everything profiled for Xcel Energy is published on APIs.io rather than in this 
 - [Xcel Energy SelfDevice API](https://apis.io/apis/xcel-energy/xcel-energy-selfdevice-api/) — Convenience resource referring to the device that hosts the API.
 - [Xcel Energy Subscription API](https://apis.io/apis/xcel-energy/xcel-energy-subscription-api/) — Subscription/notification resources for resource-change events.
 - [Xcel Energy Time API](https://apis.io/apis/xcel-energy/xcel-energy-time-api/) — Current device time and time-zone configuration.
-- [Xcel Energy UsagePoint API](https://apis.io/apis/xcel-energy/xcel-energy-usagepoint-api/) — Logical metered points that produce energy usage data for a service.
 - [Xcel Energy Demand Response API](https://apis.io/apis/xcel-energy/xcel-energy-demand-response-api/) — Demand Response programs and load control events.
 - [Xcel Energy Device Information API](https://apis.io/apis/xcel-energy/xcel-energy-device-information-api/) — Manufacturer, hardware, and firmware metadata for a device.
 - [Xcel Energy Device Status API](https://apis.io/apis/xcel-energy/xcel-energy-device-status-api/) — Operational status, op-time, and event indicators for a device.
 - [Xcel Energy Service Status API](https://apis.io/apis/xcel-energy/xcel-energy-service-status-api/) — Operational status of the Green Button Connect My Data service.
+- [Xcel Energy Usage Point API](https://apis.io/apis/xcel-energy/xcel-energy-usagepoint-api/) — Logical metered points that produce energy usage data for a service.
 
 ### Published properties
 
@@ -113,6 +113,43 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Xcel Energy Agentic Access](https://apis.io/agentic-access/xcel-energy/xcel-energy-agentic-access/)
+
+#### JSON Schema (51)
+
+The data models the API reads and writes.
+
+- [ApplicationInformation](https://apis.io/schemas/xcel-energy/xcel-energy-application-information/)
+- [Authorization](https://apis.io/schemas/xcel-energy/xcel-energy-authorization/)
+- [AuthorizationFeed](https://apis.io/schemas/xcel-energy/xcel-energy-authorization-feed/)
+- [BatchFeed](https://apis.io/schemas/xcel-energy/xcel-energy-batch-feed/)
+- [Configuration](https://apis.io/schemas/xcel-energy/xcel-energy-configuration/)
+- [CustomerAccountFeed](https://apis.io/schemas/xcel-energy/xcel-energy-customer-account-feed/)
+- [CustomerAgreementFeed](https://apis.io/schemas/xcel-energy/xcel-energy-customer-agreement-feed/)
+- [CustomerFeed](https://apis.io/schemas/xcel-energy/xcel-energy-customer-feed/)
+- [DemandResponseProgram](https://apis.io/schemas/xcel-energy/xcel-energy-demand-response-program/)
+- [DemandResponseProgramList](https://apis.io/schemas/xcel-energy/xcel-energy-demand-response-program-list/)
+- [DERControlList](https://apis.io/schemas/xcel-energy/xcel-energy-dercontrol-list/)
+- [DERList](https://apis.io/schemas/xcel-energy/xcel-energy-derlist/)
+- [DERProgram](https://apis.io/schemas/xcel-energy/xcel-energy-derprogram/)
+- [DERProgramList](https://apis.io/schemas/xcel-energy/xcel-energy-derprogram-list/)
+- [DeviceCapability](https://apis.io/schemas/xcel-energy/xcel-energy-device-capability/)
+- [DeviceInformation](https://apis.io/schemas/xcel-energy/xcel-energy-device-information/)
+- [DeviceStatus](https://apis.io/schemas/xcel-energy/xcel-energy-device-status/)
+- [ElectricPowerQualitySummary](https://apis.io/schemas/xcel-energy/xcel-energy-electric-power-quality-summary/)
+- [ElectricPowerQualitySummaryFeed](https://apis.io/schemas/xcel-energy/xcel-energy-electric-power-quality-summary-feed/)
+- [ElectricPowerUsageSummary](https://apis.io/schemas/xcel-energy/xcel-energy-electric-power-usage-summary/)
+- [ElectricPowerUsageSummaryFeed](https://apis.io/schemas/xcel-energy/xcel-energy-electric-power-usage-summary-feed/)
+- [EndDevice](https://apis.io/schemas/xcel-energy/xcel-energy-end-device/)
+- [EndDeviceControlList](https://apis.io/schemas/xcel-energy/xcel-energy-end-device-control-list/)
+- [EndDeviceList](https://apis.io/schemas/xcel-energy/xcel-energy-end-device-list/)
+- [FunctionSetAssignmentsList](https://apis.io/schemas/xcel-energy/xcel-energy-function-set-assignments-list/)
+- …and 26 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Xcel Energy Context](https://apis.io/jsonld/xcel-energy/xcel-energy-context/)
 
 #### Collections (29)
 
@@ -144,6 +181,12 @@ Postman and Open Collection request collections.
 - [Xcel Energy Green Button Connect My Data ApplicationInformation RetailCustomer API](https://apis.io/collections/xcel-energy/open-xcel-energy-retailcustomer-api/)
 - [Xcel Energy Green Button Connect My Data ApplicationInformation SelfDevice API](https://apis.io/collections/xcel-energy/open-xcel-energy-selfdevice-api/)
 - …and 4 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Xcel Energy API Rules](https://apis.io/rules/xcel-energy/xcel-energy-rules/)
 
 #### Security (2)
 
@@ -181,25 +224,24 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.xcelenergy.com/)
-- [Support](https://www.xcelenergy.com/contact_us)
+- [Getting started](https://developer-apim.aws.xcelenergy.com/setup-navigation)
 - [Terms of service](https://developer-apim.aws.xcelenergy.com/terms)
-- [Privacy policy](https://www.xcelenergy.com/privacy_policy)
 - [GitHub](https://github.com/Xcel-Energy)
 
 ## API Evangelist rating
 
-**Kin Score 15.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 16.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 16.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 20.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 31.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,8 +251,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bound |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -222,8 +264,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 23.8** — Energy & Utilities
+**Regulatory alignment 18.9** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xcel-energy/](https://apis.io/providers/xcel-energy/).
 
